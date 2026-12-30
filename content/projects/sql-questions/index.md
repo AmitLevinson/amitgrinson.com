@@ -21,6 +21,7 @@ links:
 slides: example
 subtitle: Website containing various SQL Challenges from my daily work as a Data Analyst
 title: Queries from my daily work
+canonical: "https://www.amitgrinson.com/sql-challenges/"
 url_code: ""
 url_pdf: ""
 url_slides: ""

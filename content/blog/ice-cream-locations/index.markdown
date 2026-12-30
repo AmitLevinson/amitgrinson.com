@@ -55,7 +55,7 @@ In contrast to previous blog posts of mine this one will not display code or raw
 
 ### Golda location information
 
-I web-scraped [Golda’s website]((https://www.goldaglida.co.il/%d7%a1%d7%a0%d7%99%d7%a4%d7%99%d7%9d/)) to extract relevant information such as street addresses in Hebrew. To get exact locations I geocoded those street addresses using the [{ggmap}](https://github.com/dkahle/ggmap) R package, extracting corresponding latitude & longitude coordinates for each scraped address. I then queried the received longitude and latitude for Golda’s addresses in English to validate the information initially extracted.
+I web-scraped [Golda’s website](https://www.goldaglida.co.il/%d7%a1%d7%a0%d7%99%d7%a4%d7%99%d7%9d/) to extract relevant information such as street addresses in Hebrew. To get exact locations I geocoded those street addresses using the [{ggmap}](https://github.com/dkahle/ggmap) R package, extracting corresponding latitude & longitude coordinates for each scraped address. I then queried the received longitude and latitude for Golda’s addresses in English to validate the information initially extracted.
 
 Essentially, I geocoded the data twice. Any addresses in English that didn’t match the Hebrew ones I manually checked for the correct location. I identified about 2-3 locations that the extracted information was 250 meters off. Some locations might still not be exact, but overall I think we’re good to go. You can explore the [scraping script and complete dataset with English locations](https://github.com/AmitLevinson/Datasets/tree/master/golda) for further info.
 

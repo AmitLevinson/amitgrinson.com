@@ -34,9 +34,9 @@ On various occasions I find myself wanting to learn web developement. Until I pi
 
 A website I created for my dog.
 
-**[milo-the-dog.amitgrinson.com](milo-the-dog.amitgrinson.com)**
+**[milo-the-dog.amitgrinson.com](https://milo-the-dog.amitgrinson.com/)**
 
-![](milo.png)
+![Milo's website](milo.png)
 
 ### My Sister's Cake Collection
 
@@ -44,4 +44,4 @@ My sister makes lots of delicious cakes. When someone has an occasion the common
 
 **[dr-cake.netlify.app](https://dr-cake.netlify.app/)**
 
-![](cake.png)
+![My sister's cake collection website](cake.png)

@@ -21,7 +21,7 @@ format: hugo-md
 
 ---
 
-![](featured.png)
+![Queries from my daily work](featured.png)
 
 ### Project Overview
 

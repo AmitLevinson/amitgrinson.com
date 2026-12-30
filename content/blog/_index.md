@@ -4,6 +4,7 @@ cascade:
   show_author_byline: true
   show_comments: true
   show_post_date: true
+description: "Writeups about data analysis and visualizations using R, SQL and/or Python."
 layout: list-sidebar
 show_author_byline: true
 show_button_links: false

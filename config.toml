@@ -13,6 +13,7 @@ paginate = 10
 preserveTaxonomyNames = true
 ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_cache$", "\\.knit\\.md$", "\\.utf8\\.md$",  "\\.qmd$", "\\.ipynb$", "\\.py$"  ]
 enableEmoji = true
+enableRobotsTXT = true
 
 # https://github.com/rbind/apreshill/blob/main/config.toml
 
@@ -32,6 +33,13 @@ enableEmoji = true
   orgName = "Payoneer"
   orgLocal = ""
   description = "Code, Data, Analytics & Visualizations"
+  # Used in meta descriptions, Open Graph, and JSON-LD. Drawn from the homepage bio.
+  seoDescription = "Amit Grinson writes about data analytics, data visualization, and coding in R, Python, and SQL."
+  # Google Search Console HTML verification token.
+  # When Search Console gives you:
+  #   <meta name="google-site-verification" content="TOKEN_HERE">
+  # paste only TOKEN_HERE below. Leave empty until then.
+  googleSiteVerification = ""
   favicon = "/img/favicon.ico"
   logo = "/img/blogophonic-mark-dark.png"
   mainSections = ["blog", "projects", "talk"]

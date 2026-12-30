@@ -1,5 +1,6 @@
 <head>
   {{ partial "meta.html" . }}
+  {{ partial "schema.html" . }}
 	{{ if (.Params.mermaid) }}
 	<!-- MermaidJS support -->
 	<script async src="https://unpkg.com/mermaid@8.2.3/dist/mermaid.min.js"></script>
@@ -18,11 +19,11 @@
   <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}" media="screen">
   <!-- panelset.js -->
   {{ $panelsetJs := resources.Get "js/panelset.js" | js.Build "panelset.js" | minify | fingerprint }}
-  <script src="{{ $panelsetJs.RelPermalink }}" type="text/javascript"></script>
+  <script src="{{ $panelsetJs.RelPermalink }}" type="text/javascript" defer></script>
   <!-- headroom.js -->
   {{ $mainJs := resources.Get "js/main.js" | js.Build "main.js" | minify | fingerprint }}
-  <script src="{{ $mainJs.RelPermalink }}" type="text/javascript"></script>
+  <script src="{{ $mainJs.RelPermalink }}" type="text/javascript" defer></script>
   <!-- toc.js -->
   {{ $tocJs := resources.Get "js/toc.js" | js.Build "toc.js" | minify | fingerprint }}
-  <script src="{{ $tocJs.RelPermalink }}" type="text/javascript"></script>
+  <script src="{{ $tocJs.RelPermalink }}" type="text/javascript" defer></script>
 </head>

@@ -2,7 +2,7 @@
 cascade:
   headless: true
 description: |
-  A website template for Hugo developed by RStudio & Formspree and available for free.
+  About Amit Grinson (Levinson), a Data Scientist @ Meta living in Rehovot, Israel, who blogs about R, SQL, Python, and data visualization.
 show_header: true
 sidebar_left: false
 title: About

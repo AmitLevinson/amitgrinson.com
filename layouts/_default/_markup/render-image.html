@@ -1,0 +1,10 @@
+{{ $alt := .Text }}
+{{ if not $alt }}
+  {{ with .Title }}
+    {{ $alt = . }}
+  {{ else }}
+    {{ $alt = .Page.Title }}
+  {{ end }}
+{{ end }}
+{{ $src := .Destination }}
+<img src="{{ $src | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy">
