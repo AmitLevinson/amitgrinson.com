@@ -39,7 +39,7 @@ enableRobotsTXT = true
   # When Search Console gives you:
   #   <meta name="google-site-verification" content="TOKEN_HERE">
   # paste only TOKEN_HERE below. Leave empty until then.
-  googleSiteVerification = ""
+  googleSiteVerification = "acqBeSbjGTjzBWaNHwmK3fxaVkSjEO1eG1yR87MWVr8"
   favicon = "/img/favicon.ico"
   logo = "/img/blogophonic-mark-dark.png"
   mainSections = ["blog", "projects", "talk"]

@@ -39,7 +39,7 @@
      paste only the TOKEN_HERE value into params.googleSiteVerification in config.toml.
      Leave the param empty until then. */}}
 {{ with site.Params.googleSiteVerification }}
-<meta name="google-site-verification" content="{{ . }}">
+<meta name="google-site-verification" content="{{ . }}" />
 {{ end }}
 
 {{ with site.Params.twitter }}
