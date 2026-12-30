@@ -1,4 +1,4 @@
-{{/* JSON-LD using only facts already published on this site. Confirm jobTitle before relying on rich results. */}}
+{{/* JSON-LD. jobTitle/worksFor confirmed by the owner: Data Analyst at Wenrix. */}}
 {{ $brand := "Amit Grinson" }}
 {{ $home := "" | absURL }}
 {{ $avatar := "avatar.png" | absURL }}
@@ -17,7 +17,8 @@
   "image" $avatar
   "description" $desc
   "sameAs" $sameAs
-  "jobTitle" "Data Scientist @ Meta"
+  "jobTitle" "Data Analyst"
+  "worksFor" (dict "@type" "Organization" "name" "Wenrix")
 }}
 {{ $website := dict
   "@type" "WebSite"
