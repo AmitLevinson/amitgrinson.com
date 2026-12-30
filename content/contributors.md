@@ -1,5 +1,5 @@
 ---
-description: Thank you to all the contributors!
+description: Contributors to the Hugo Apéro theme used by this website.
 draft: false
 layout: standard
 show_title_as_headline: true

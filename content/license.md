@@ -1,6 +1,5 @@
 ---
-description: The "kitchen sink," if you will ... a page showing examples of type and
-  page elements included in this template.
+description: Blog posts on this site are released under a Creative Commons Attribution-ShareAlike 4.0 International License.
 draft: false
 layout: standard
 show_title_as_headline: true

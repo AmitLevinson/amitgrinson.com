@@ -6,3 +6,5 @@
 resources/
 assets/jsconfig.js
 /.quarto/
+/public/
+/resources/

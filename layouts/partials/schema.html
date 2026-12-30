@@ -1,0 +1,77 @@
+{{/* JSON-LD. jobTitle/worksFor confirmed by the owner: Data Analyst at Wenrix. */}}
+{{ $brand := "Amit Grinson" }}
+{{ $home := "" | absURL }}
+{{ $avatar := "avatar.png" | absURL }}
+{{ $desc := site.Params.seoDescription | default site.Params.description }}
+{{ $sameAs := slice
+  "https://github.com/AmitLevinson"
+  "https://twitter.com/Amit_Levinson"
+  "https://www.facebook.com/amit.levinson.7/"
+}}
+{{ $person := dict
+  "@type" "Person"
+  "@id" (printf "%s#person" $home)
+  "name" $brand
+  "alternateName" (slice "Amit Grinson Levinson" "Amit Levinson")
+  "url" $home
+  "image" $avatar
+  "description" $desc
+  "sameAs" $sameAs
+  "jobTitle" "Data Analyst"
+  "worksFor" (dict "@type" "Organization" "name" "Wenrix")
+}}
+{{ $website := dict
+  "@type" "WebSite"
+  "@id" (printf "%s#website" $home)
+  "name" $brand
+  "url" $home
+  "description" $desc
+  "inLanguage" "en"
+  "publisher" (dict "@id" (printf "%s#person" $home))
+}}
+
+{{ if .IsHome }}
+{{ $graph := dict "@context" "https://schema.org" "@graph" (slice $person $website) }}
+<script type="application/ld+json">{{ $graph | jsonify | safeJS }}</script>
+{{ else if and .IsPage (eq .Section "blog") }}
+{{ $image := site.Params.sharing_image | absURL }}
+{{ with .Resources.ByType "image" }}
+  {{ with (.GetMatch "*feature*") }}
+    {{ $image = .Permalink }}
+  {{ end }}
+{{ end }}
+{{ $postDesc := .Params.summary | default (.Params.subtitle | default (.Params.description | default .Summary)) }}
+{{ $postDesc = $postDesc | markdownify | plainify | htmlUnescape }}
+{{ $article := dict
+  "@context" "https://schema.org"
+  "@type" "BlogPosting"
+  "headline" .Title
+  "description" $postDesc
+  "datePublished" (.Date.Format "2006-01-02")
+  "dateModified" (.Lastmod.Format "2006-01-02")
+  "inLanguage" "en"
+  "mainEntityOfPage" .Permalink
+  "url" .Permalink
+  "image" $image
+  "author" (dict "@id" (printf "%s#person" $home) "@type" "Person" "name" $brand "url" $home)
+  "publisher" (dict "@id" (printf "%s#person" $home) "@type" "Person" "name" $brand)
+}}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+{{ else if not .IsHome }}
+{{ $pageDesc := .Params.description | default (.Params.subtitle | default (.Params.excerpt | default (.Params.summary | default .Summary))) }}
+{{ if not $pageDesc }}
+  {{ $pageDesc = site.Params.seoDescription | default site.Params.description }}
+{{ end }}
+{{ $pageDesc = $pageDesc | markdownify | plainify }}
+{{ $webpage := dict
+  "@context" "https://schema.org"
+  "@type" "WebPage"
+  "name" .Title
+  "description" $pageDesc
+  "url" .Permalink
+  "inLanguage" "en"
+  "isPartOf" (dict "@id" (printf "%s#website" $home))
+  "about" (dict "@id" (printf "%s#person" $home))
+}}
+<script type="application/ld+json">{{ $webpage | jsonify | safeJS }}</script>
+{{ end }}

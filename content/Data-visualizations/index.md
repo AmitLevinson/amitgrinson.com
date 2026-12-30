@@ -91,7 +91,7 @@ Visualizations I created for random occasions (e.g. leisure, interest)
 
 #### Israel's Vaccine Admission <a href="https://github.com/AmitLevinson/single_visualizations/blob/master/israel-vaccinated/isr_vaccinated.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img alt = 'Map of Israel with part of filled representing the number of individuals who vaccinated' src ="https://github.com/AmitLevinson/single_visualizations/raw/master/israel-vaccinated/israel-vaccinated.png" width = "550">
+<img loading="lazy" alt = 'Map of Israel with part of filled representing the number of individuals who vaccinated' src ="https://github.com/AmitLevinson/single_visualizations/raw/master/israel-vaccinated/israel-vaccinated.png" width = "550">
 
 </div>
 
@@ -241,7 +241,7 @@ A daily mapping visualization challenged aimed at the spatial community througho
 
 #### Lines <a href="https://github.com/AmitLevinson/30daymapchallenge/blob/main/2020/Code/02_lines/02_lines.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30daymapchallenge/blob/main/2020/Code/02_lines/02_lines.png?raw=true" width = "400">
+<img loading="lazy" alt="30DayMapChallenge 2020 lines map" src="https://github.com/AmitLevinson/30daymapchallenge/blob/main/2020/Code/02_lines/02_lines.png?raw=true" width = "400">
 
 </div>
 
@@ -249,7 +249,7 @@ A daily mapping visualization challenged aimed at the spatial community througho
 
 #### Points <a href="https://github.com/AmitLevinson/30daymapchallenge/blob/main/2020/Code/01_points/01_points.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://raw.githubusercontent.com/AmitLevinson/30daymapchallenge/main/2020/Code/01_points/01_points.png" width ="750">
+<img loading="lazy" alt="30DayMapChallenge 2020 points map" src="https://raw.githubusercontent.com/AmitLevinson/30daymapchallenge/main/2020/Code/01_points/01_points.png" width ="750">
 
 </div>
 
@@ -271,7 +271,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Part to whole <a href="https://github.com/AmitLevinson/30day-chart-challenge/tree/main/2022/01_part_to_whole" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/01_part_to_whole/01.png?raw=true" width = "700">
+<img loading="lazy" alt="30DayChartChallenge 2022 part-to-whole chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/01_part_to_whole/01.png?raw=true" width = "700">
 
 </div>
 
@@ -279,7 +279,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Pictogram <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/02_pictogram/02.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/02_pictogram/02.png?raw=true" width = "700">
+<img loading="lazy" alt="30DayChartChallenge 2022 pictogram chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/02_pictogram/02.png?raw=true" width = "700">
 
 </div>
 
@@ -287,7 +287,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Physical <a href="https://github.com/AmitLevinson/30day-chart-challenge/tree/main/2022/07_physical" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/07_physical/run.png?raw=true" width = "700">
+<img loading="lazy" alt="30DayChartChallenge 2022 physical chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/2022/07_physical/run.png?raw=true" width = "700">
 
 </div>
 
@@ -308,7 +308,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Upwards <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/20_upwards/upwards.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/20_upwards/upwards.png?raw=true" width = "700">
+<img loading="lazy" alt="30DayChartChallenge 2021 upwards chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/20_upwards/upwards.png?raw=true" width = "700">
 
 </div>
 
@@ -316,7 +316,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Connections <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/18_connections/packages.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/18_connections/geoms.png?raw=true" width = "700">
+<img loading="lazy" alt="30DayChartChallenge 2021 connections chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/18_connections/geoms.png?raw=true" width = "700">
 
 </div>
 
@@ -324,7 +324,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Circular <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/11_circular/balls.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/11_circular/balls.png?raw=true" width ="700">
+<img loading="lazy" alt="30DayChartChallenge 2021 circular chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/11_circular/balls.png?raw=true" width ="700">
 
 </div>
 
@@ -332,7 +332,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Statistics <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/09_statistics/uniform.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/09_statistics/uniform.png?raw=true" width ="650">
+<img loading="lazy" alt="30DayChartChallenge 2021 statistics chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/09_statistics/uniform.png?raw=true" width ="650">
 
 </div>
 
@@ -340,7 +340,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Experimental <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/06/experimental.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/06/experimental.png?raw=true" width ="750">
+<img loading="lazy" alt="30DayChartChallenge 2021 experimental chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/06/experimental.png?raw=true" width ="750">
 
 </div>
 
@@ -348,7 +348,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Slope <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/05_slope/slope.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/05_slope/vdem.png?raw=true" width ="700">
+<img loading="lazy" alt="30DayChartChallenge 2021 slope chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/05_slope/vdem.png?raw=true" width ="700">
 
 </div>
 
@@ -356,7 +356,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Magical <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/04_magical/magic.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/04_magical/magic.png?raw=true" width ="700">
+<img loading="lazy" alt="30DayChartChallenge 2021 magical chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/04_magical/magic.png?raw=true" width ="700">
 
 </div>
 
@@ -364,7 +364,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Pictogram <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/02_pictogram/pm.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/02_pictogram/pm.png?raw=true" width ="700">
+<img loading="lazy" alt="30DayChartChallenge 2021 pictogram chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/02_pictogram/pm.png?raw=true" width ="700">
 
 </div>
 
@@ -372,7 +372,7 @@ A daily visualization challenge across several themes throughout April using any
 
 #### Part-to-whole <a href="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/01_part_to_whole/01_part_to_whole.R" target="_blank" rel="noopener"><i class="fas fa-code"></i></a>
 
-<img src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/01_part_to_whole/retweet.png?raw=true" width ="650">
+<img loading="lazy" alt="30DayChartChallenge 2021 part-to-whole chart" src="https://github.com/AmitLevinson/30day-chart-challenge/blob/main/code_and_plots/01_part_to_whole/retweet.png?raw=true" width ="650">
 
 </div>
 

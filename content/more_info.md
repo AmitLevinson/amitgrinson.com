@@ -1,5 +1,5 @@
 ---
-description: Thank you to all the contributors!
+description: Notes on how this website is built, including contributors, license, and source code.
 draft: false
 layout: standard
 show_title_as_headline: true
